@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <title>FIT2102 A1 2023</title>
+  </head>
+  <body>
+    <h4 style="text-align: center; margin: 0 auto;">
+      [w]: hard drop <br>
+      [s]: soft drop <br>
+      [a]/[d]: move left/right <br>
+      [r]/[t]: rotate clockwise/counterclockwise <br>
+      [f]: hold piece <br>
+      [ENTER]: start game/reset <br>
+      (if you are having issues with the controls, try turning caps lock on/off) <br><br><br>
+      GAMEPLAY MECHANICS: <br>
+      every row cleared gives 100 points, clearing 4 lines in 1 go gives bonus 50 points <br>
+      every 500 points earned increases the level by 1, 
+      as the level increases, the block speed increases along with it <br>
+    </h4>
+    <h1>Tetris</h1>
+    <main id="main" class="flex row">
+      <svg id="svgCanvas">
+        <!-- game over text box -->
+        <g id="gameOver" visibility="hidden">
+          <rect x="26" y="120" fill="white" height="48" width="149"></rect>
+          <text x="36" y="150">Game Over</text>
+        </g>
+      </svg>
+      <div id="sideBar" class="flex col">
+        <svg id="svgPreview"></svg>
+        <div id="info" class="flex col">
+          <div class="text">
+            <span class="left">Level: </span>
+            <span class="right" id="levelText">...</span>
+          </div>
+          <div class="text">
+            <span class="left">Score: </span>
+            <span class="right" id="scoreText">...</span>
+          </div>
+          <div class="text">
+            <span class="left">Highscore: </span>
+            <span class="right" id="highScoreText">...</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
